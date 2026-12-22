@@ -25,5 +25,5 @@ jobs:
       - uses: sohamd22/mochi-github@50eeec2f033252728b271a78f799b10d6996973a # v1
         with:
           name: Aryan Keluskar
-          role: Software engineer and ML researcher
+          role: Research Engineer at Supermemory
           fields: AI agents, language models, protein sequencing
