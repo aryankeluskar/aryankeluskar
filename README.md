@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/mochi/mochi-dark.svg">
-    <img alt="Mochi, whose mood follows my GitHub contributions" src="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/mochi/mochi-light.svg" width="830">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/refs/heads/mochi/mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my GitHub contributions" src="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/refs/heads/mochi/mochi-light.svg" width="830">
   </picture>
 </p>
 
