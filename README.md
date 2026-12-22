@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/mochi/mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my GitHub contributions" src="https://raw.githubusercontent.com/aryankeluskar/aryankeluskar/mochi/mochi-light.svg" width="830">
+  </picture>
+</p>
+
 <h1>👋 Hello Developers! </h1> 
 
 I’m Aryan Keluskar (@aryankeluskar) => [website](https://www.aryankeluskar.com/) | [resume](https://dub.sh/aryans-resume)
