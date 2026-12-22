@@ -7,7 +7,7 @@
 
 I work on memory for AI agents at [Supermemory](https://supermemory.ai/). I also built [git-fs](https://github.soy.run), a coding agent that runs in your browser.
 
-[Website](https://www.aryankeluskar.com/) · [Résumé](https://dub.sh/aryans-resume) · [Google Scholar](https://scholar.google.com/citations?user=wVDeZtcAAAAJ&hl=en)
+[Website](https://www.aryankeluskar.com/) · [Resume](https://dub.sh/aryans-resume) · [Google Scholar](https://scholar.google.com/citations?user=wVDeZtcAAAAJ&hl=en)
 
 <details>
   <summary>GitHub stats</summary>
